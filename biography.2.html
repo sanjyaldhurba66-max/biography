@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>व्यक्तिगत जीवनी | वरिष्ठ शिक्षा अधिकृत</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts for Crisp Devanagari Typography (Noto Sans Devanagari & Mukta) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Devanagari"', '"Mukta"', 'sans-serif'],
+                        display: ['"Mukta"', '"Noto Sans Devanagari"', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#F7F3EB',
+                            200: '#EFE7D6',
+                        },
+                        slatebrand: {
+                            800: '#1E293B',
+                            900: '#0F172A',
+                        },
+                        crimson: {
+                            700: '#9B1C1C',
+                            800: '#7F1D1D',
+                        },
+                        goldaccent: {
+                            500: '#D97706',
+                            600: '#B45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream-50 text-slate-800 font-sans antialiased selection:bg-crimson-700 selection:text-white">
+
+    <!-- Subtle Decorative Top Bar (Nepali Cultural Crimson & Gold Accent) -->
+    <div class="h-2 w-full bg-gradient-to-r from-crimson-800 via-crimson-700 to-goldaccent-600"></div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur-md border-b border-cream-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <!-- Simple Book/Education Emblem SVG -->
+                <div class="w-9 h-9 rounded-lg bg-crimson-800 text-cream-50 flex items-center justify-center shadow-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                    </svg>
+                </div>
+                <span class="font-display font-bold text-lg sm:text-xl text-slatebrand-900 tracking-wide">
+                    जीवन गाथा
+                </span>
+            </div>
+
+            <!-- Navigation Links (Desktop & Tablet) -->
+            <nav class="hidden md:flex space-x-7 text-sm font-medium text-slate-600">
+                <a href="#parichaya" class="hover:text-crimson-700 transition-colors">व्यक्तिगत विवरण</a>
+                <a href="#sangharsha" class="hover:text-crimson-700 transition-colors">जीवन परिचय र संघर्ष</a>
+                <a href="#yatra" class="hover:text-crimson-700 transition-colors">जीवन यात्रा</a>
+                <a href="#yogdan" class="hover:text-crimson-700 transition-colors">शैक्षिक दृष्टिकोण</a>
+            </nav>
+
+            <!-- Quick Contact / Quote Trigger Button -->
+            <button onclick="scrollToSection('sangharsha')" class="px-4 py-2 rounded-full bg-slatebrand-900 text-cream-50 text-xs sm:text-sm font-medium hover:bg-crimson-800 transition-all shadow-sm">
+                जीवनी पढ्नुहोस्
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12 sm:space-y-16">
+
+        <!-- HERO SECTION: Profile Photo & Core Identity -->
+        <section class="relative bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-cream-200 overflow-hidden">
+            <!-- Subtle Background Pattern Accent -->
+            <div class="absolute top-0 right-0 -mt-12 -mr-12 w-64 h-64 rounded-full bg-cream-100/70 pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 -mb-12 -ml-12 w-48 h-48 rounded-full bg-crimson-700/5 pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                
+                <!-- ===================================================================== -->
+                <!-- PHOTO PLACEHOLDER SECTION: Paste your own Image URL in the src="" below -->
+                <!-- ===================================================================== -->
+                <div class="flex-shrink-0 flex flex-col items-center">
+                    <div class="relative group">
+                        <!-- Decorative Frame Ring -->
+                        <div class="absolute -inset-1.5 rounded-2xl bg-gradient-to-tr from-crimson-800 via-goldaccent-500 to-slatebrand-800 opacity-75 blur-[2px]"></div>
+                        
+                        <div class="relative w-48 h-56 sm:w-56 sm:h-64 rounded-2xl overflow-hidden bg-cream-100 border-4 border-white shadow-md">
+                            <!-- 
+                                [निर्देशन / INSTRUCTION]: 
+                                तलको src="" भित्र आफ्नो फोटोको प्रत्यक्ष लिङ्क (Direct Image Link) राख्नुहोस्।
+                                (Replace the URL inside src="..." below with your own image link)
+                            -->
+                            <img 
+                                id="profile-photo"
+                                src="https://scontent.fbwa5-2.fna.fbcdn.net/v/t39.30808-6/737730445_4439587773026323_1282816239363400893_n.jpg?stp=dst-jpg_tt6&cstp=mx416x896&ctp=s416x896&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=uSpCJhFDtRYQ7kNvwFNy5j4&_nc_oc=AdrNxa8zA6Jc939q79dfFo5lpewHF9e5AQCKmsUHusgFptgrr5UHlnKP4fsQe33t0ZJa9eKirrgu2XloP0uiKpVX&_nc_zt=23&_nc_ht=scontent.fbwa5-2.fna&_nc_gid=Y66aYz_PvL37ZNcVtNrz7w&_nc_ss=7b389&oh=00_AQXRwkXIR-U2Ll6GOeq7TSB__dpXash7iKj_Nh2vSjZFCg&oe=6B19E166" 
+                                alt="वरिष्ठ शिक्षा अधिकृतको तस्बिर"
+                                class="w-full h-full object-cover object-center"
+                                onerror="this.onerror=null; this.src='https://placehold.co/400x460/1E293B/FDFBF7?text=%E0%A4%AB%E0%A5%8B%E0%A4%9F%E0%A5%8B+%E0%A4%AF%E0%A4%B9%E0%A4%BE%E0%A4%81+%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A5%8D%E0%A4%A8%E0%A5%81%E0%A4%B9%E0%A5%8B%E0%A4%B8%E0%A5%8D';"
+                            />
+                        </div>
+                    </div>
+                    <span class="mt-3 text-xs text-slate-500 bg-cream-100 px-3 py-1 rounded-full border border-cream-200">
+                        सेवा र समर्पणको प्रतीक
+                    </span>
+                </div>
+                <!-- ===================================================================== -->
+
+                <!-- Hero Text & Title -->
+                <div class="flex-1 text-center md:text-left space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-crimson-700/10 text-crimson-800 text-xs sm:text-sm font-semibold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-crimson-700"></span>
+                        नेपाल सरकार • शिक्षा सेवा
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slatebrand-900 leading-tight">
+                        वरिष्ठ शिक्षा अधिकृत (धुर्ब लाल सँज्याल)
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-slate-600 font-medium">
+                        (Senior Education Officer) (Dhurba lal sanjyal)
+                    </p>
+
+                    <p class="text-slate-600 leading-relaxed text-base sm:text-lg max-w-2xl">
+                        “अभाव र गरिबीले मानिसको बाटो छेक्न सक्छ, तर दृढ इच्छाशक्ति र शिक्षाप्रतिको लगावले हरेक अँध्यारोलाई चिरेर उज्यालो भविष्य निर्माण गर्दछ।”
+                    </p>
+
+                    <!-- Quick Highlight Badges -->
+                    <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-cream-100 border border-cream-200 text-sm">
+                            <span class="text-slate-500">जन्म वर्ष:</span>
+                            <strong class="text-slatebrand-900 ml-1">वि.सं. २०४३</strong>
+                        </div>
+                        <div class="px-4 py-2 rounded-xl bg-cream-100 border border-cream-200 text-sm">
+                            <span class="text-slate-500">कार्यक्षेत्र:</span>
+                            <strong class="text-slatebrand-900 ml-1">शैक्षिक प्रशासन तथा नीति निर्माण</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PERSONAL DETAILS SECTION (व्यक्तिगत तथा पारिवारिक विवरण) -->
+        <section id="parichaya" class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-8 w-1.5 rounded-full bg-crimson-700"></div>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatebrand-900">
+                    व्यक्तिगत तथा पारिवारिक विवरण
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Card 1: Designation -->
+                <div class="bg-white p-6 rounded-2xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-slatebrand-900/5 text-slatebrand-900 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">वर्तमान पद</p>
+                    <h3 class="text-lg font-bold text-slatebrand-900 mt-1">वरिष्ठ शिक्षा अधिकृत</h3>
+                    <p class="text-xs text-slate-500 mt-1">Senior Education Officer</p>
+                </div>
+
+                <!-- Card 2: Date of Birth -->
+                <div class="bg-white p-6 rounded-2xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-goldaccent-500/10 text-goldaccent-600 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">जन्म मिति</p>
+                    <h3 class="text-lg font-bold text-slatebrand-900 mt-1">वि.सं. २०४३ साल</h3>
+                    <p class="text-xs text-slate-500 mt-1">सन् १९८६ / १९८७</p>
+                </div>
+
+                <!-- Card 3: Mother's Name -->
+                <div class="bg-white p-6 rounded-2xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-crimson-700/10 text-crimson-700 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">आमाको नाम</p>
+                    <h3 class="text-lg font-bold text-slatebrand-900 mt-1">मुक्त देवी संज्याल</h3>
+                    <p class="text-xs text-slate-500 mt-1">Mukt Devi Sanjyal</p>
+                </div>
+
+                <!-- Card 4: Father's Name -->
+                <div class="bg-white p-6 rounded-2xl border border-cream-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-700/10 text-emerald-700 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">बुबाको नाम</p>
+                    <h3 class="text-lg font-bold text-slatebrand-900 mt-1">सर्प लाल संज्याल</h3>
+                    <p class="text-xs text-slate-500 mt-1">Sharpa Lal Sanjyal</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BIOGRAPHY SECTION (जीवन परिचय र संघर्ष) -->
+        <section id="sangharsha" class="bg-white rounded-3xl p-6 sm:p-10 border border-cream-200 shadow-sm space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-cream-200 pb-4">
+                <div class="flex items-center gap-3">
+                    <div class="h-8 w-1.5 rounded-full bg-goldaccent-600"></div>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatebrand-900">
+                        जीवन परिचय र संघर्ष
+                    </h2>
+                </div>
+                <span class="text-xs font-medium text-crimson-800 bg-crimson-700/10 px-3 py-1 rounded-full self-start sm:self-auto">
+                    कठिन बाल्यकालदेखि सफल नेतृत्वसम्म
+                </span>
+            </div>
+
+            <div class="space-y-5 text-slate-700 text-base sm:text-lg leading-relaxed">
+                <p>
+                    वि.सं. <strong>२०४३ सालमा</strong> बुबा <strong>सर्प लाल संज्याल</strong> र आमा <strong>मुक्त देवी संज्याल</strong>को सुपुत्रका रूपमा जन्मिनुभएका उहाँको बाल्यकाल अत्यन्तै कठिन, अभावग्रस्त र संघर्षपूर्ण परिवेशमा बित्यो। सामान्य परिवारमा जन्मिनुभएका कारण बाल्यकालदेखि नै आर्थिक विपन्नता र गरिबीको गहिरो अनुभव उहाँले नजिकबाट व्यहोर्नुपर्‍यो।
+                </p>
+
+                <p>
+                    गाउँघरको साधारण परिवेशमा हुर्कँदै गर्दा आधारभूत शैक्षिक सामग्री, कापी-कलम र उचित अध्ययन वातावरणको समेत ठूलो अभाव थियो। बिहान-बेलुका घरको काममा आमाबुबालाई सघाउँदै, कयौँ रात टुकी र मधुरो उज्यालोको भरमा अध्ययन गरेर उहाँले आफ्नो प्राथमिक तथा माध्यमिक शिक्षा अघि बढाउनुभयो। गरिबीले कहिल्यै उहाँको अध्ययनप्रतिको भोक र आत्मविश्वासलाई कमजोर बनाउन सकेन; बरु प्रत्येक कठिनाइले उहाँलाई अझ परिपक्व, अनुशासित र लक्ष्यप्रति अडिग बनाउँदै लग्यो।
+                </p>
+
+                <p>
+                    आमा मुक्त देवी संज्याल र बुबा सर्प लाल संज्यालले दुःख-कष्ट सहेर दिनुभएको संस्कार, इमानदारी र हौसलालाई जीवनको मूल मन्त्र मान्दै उहाँले उच्च शिक्षा हासिल गर्नुभयो। निरन्तरको परिश्रम, अठोट र लगनशीलताकै परिणामस्वरूप आज उहाँ राष्ट्रको शिक्षा क्षेत्रको एक गरिमामय पद—<strong>वरिष्ठ शिक्षा अधिकृत</strong>को रूपमा सेवारत हुनुहुन्छ।
+                </p>
+
+                <p>
+                    आफूले भोगेको कठिन बाल्यकाल र शैक्षिक अभावलाई नजिकबाट बुझ्नुभएका उहाँले आज दुर्गम तथा विपन्न वर्गका बालबालिकाको गुणस्तरीय शिक्षामा पहुँच पुर्‍याउन, सार्वजनिक शिक्षाको सुधार गर्न र शैक्षिक सुशासन कायम गर्न महत्वपूर्ण भूमिका निर्वाह गर्दै आउनुभएको छ। उहाँको जीवनयात्रा आजका युवा तथा विद्यार्थीहरूका लागि धैर्य, परिश्रम र सफलताको एक जीवन्त प्रेरणा हो।
+                </p>
+            </div>
+        </section>
+
+        <!-- LIFE TIMELINE / MILESTONES (जीवन यात्राका प्रमुख मोडहरू) -->
+        <section id="yatra" class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-8 w-1.5 rounded-full bg-slatebrand-900"></div>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-slatebrand-900">
+                    जीवन यात्राका प्रमुख मोडहरू
+                </h2>
+            </div>
+
+            <div class="relative border-l-2 border-crimson-700/30 ml-4 sm:ml-6 space-y-8 py-2">
+                <!-- Milestone 1 -->
+                <div class="relative pl-8">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-crimson-700 ring-4 ring-cream-50"></span>
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl border border-cream-200 shadow-sm">
+                        <span class="text-xs font-bold text-crimson-700 uppercase tracking-wider">वि.सं. २०४३</span>
+                        <h3 class="text-lg font-bold text-slatebrand-900 mt-1">जन्म र पारिवारिक आधार</h3>
+                        <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+                            बुबा सर्प लाल संज्याल र आमा मुक्त देवी संज्यालको कोखबाट जन्म। सामान्य र आर्थिक रूपले कमजोर परिवारमा जीवनको सुरुवात।
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Milestone 2 -->
+                <div class="relative pl-8">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-goldaccent-600 ring-4 ring-cream-50"></span>
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl border border-cream-200 shadow-sm">
+                        <span class="text-xs font-bold text-goldaccent-600 uppercase tracking-wider">बाल्यकाल र विद्यालय शिक्षा</span>
+                        <h3 class="text-lg font-bold text-slatebrand-900 mt-1">गरिबी र अभावबीच अध्ययनको निरन्तरता</h3>
+                        <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+                            आर्थिक कठिनाइ र सीमित स्रोतसाधनका बाबजुद घरायसी कामसँगै नियमित अध्ययन गर्दै विद्यालय तहको शिक्षा सफलतापूर्वक पूरा।
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Milestone 3 -->
+                <div class="relative pl-8">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slatebrand-800 ring-4 ring-cream-50"></span>
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl border border-cream-200 shadow-sm">
+                        <span class="text-xs font-bold text-slatebrand-800 uppercase tracking-wider">उच्च शिक्षा र लोक सेवा तयारी</span>
+                        <h3 class="text-lg font-bold text-slatebrand-900 mt-1">कठोर साधना र शैक्षिक दक्षता</h3>
+                        <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+                            उच्च अध्ययन पूरा गरी शिक्षा क्षेत्रमा योगदान दिने अठोटका साथ निजामती सेवाको कठिन प्रतिस्पर्धामा सफलता हासिल।
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Milestone 4 -->
+                <div class="relative pl-8">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-700 ring-4 ring-cream-50"></span>
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl border border-cream-200 shadow-sm">
+                        <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider">वर्तमान जिम्मेवारी</span>
+                        <h3 class="text-lg font-bold text-slatebrand-900 mt-1">वरिष्ठ शिक्षा अधिकृतको रूपमा राष्ट्रसेवा</h3>
+                        <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+                            शैक्षिक गुणस्तर अभिवृद्धि, नीति कार्यान्वयन, शिक्षक तथा विद्यालय व्यवस्थापन र समतामूलक शिक्षाको प्रवर्द्धनमा सक्रिय नेतृत्व।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CORE VALUES & EDUCATIONAL VISION (शैक्षिक दृष्टिकोण र मूल्यमान्यता) -->
+        <section id="yogdan" class="bg-slatebrand-900 text-cream-50 rounded-3xl p-6 sm:p-10 shadow-md">
+            <div class="max-w-3xl space-y-3 mb-8">
+                <span class="text-goldaccent-500 text-xs font-bold uppercase tracking-widest">कार्यशैली र आदर्श</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+                    शैक्षिक दृष्टिकोण र जीवनका मूल्यमान्यता
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    संघर्षले खारिएको जीवन अनुभवबाट जन्मिएका मुख्य कार्यसिद्धान्तहरू:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slatebrand-800/80 border border-slate-700 p-6 rounded-2xl space-y-3">
+                    <div class="w-10 h-10 rounded-xl bg-crimson-700/20 text-crimson-400 flex items-center justify-center font-bold text-lg">
+                        ०१
+                    </div>
+                    <h3 class="text-lg font-bold text-white">समान शैक्षिक अवसर</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        आर्थिक अभावका कारण कुनै पनि बालबालिका शिक्षाको उज्यालोबाट वञ्चित हुनुहुँदैन भन्ने दृढ विश्वास।
+                    </p>
+                </div>
+
+                <div class="bg-slatebrand-800/80 border border-slate-700 p-6 rounded-2xl space-y-3">
+                    <div class="w-10 h-10 rounded-xl bg-goldaccent-500/20 text-goldaccent-400 flex items-center justify-center font-bold text-lg">
+                        ०२
+                    </div>
+                    <h3 class="text-lg font-bold text-white">इमानदारी र कर्तव्यनिष्ठा</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        सार्वजनिक प्रशासनमा पारदर्शिता, अनुशासन र राष्ट्रप्रतिको निःस्वार्थ सेवाभावलाई सर्वोपरी ठान्ने कार्यशैली।
+                    </p>
+                </div>
+
+                <div class="bg-slatebrand-800/80 border border-slate-700 p-6 rounded-2xl space-y-3">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-lg">
+                        ०३
+                    </div>
+                    <h3 class="text-lg font-bold text-white">निरन्तर सिकाइ र सुधार</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        समयसापेक्ष प्रविधि र व्यावहारिक ज्ञानमार्फत सामुदायिक विद्यालयहरूको शैक्षिक गुणस्तर उकास्ने लक्ष्य।
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-cream-200 bg-cream-100/60 mt-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-600">
+            <div class="text-center sm:text-left">
+                <p class="font-semibold text-slatebrand-900">वरिष्ठ शिक्षा अधिकृत — धुर्ब लाल सँज्याल</p>
+                <p class="text-xs text-slate-500 mt-0.5">परिश्रम, इमानदारी र शिक्षाप्रतिको समर्पण</p>
+            </div>
+            <div class="text-xs text-slate-500">
+                © वि.सं. २०८३ • सर्वाधिकार सुरक्षित
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll Script -->
+    <script>
+        // Smooth scroll helper for navigation buttons
+        function scrollToSection(sectionId) {
+            try {
+                const element = document.getElementById(sectionId);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            } catch (error) {
+                console.error("Navigation scroll error:", error);
+            }
+        }
+    </script>
+</body>
+</html>
